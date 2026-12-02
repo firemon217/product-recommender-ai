@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: product-recommender
+
+server:
+  port: 8080
+
+app:
+  llm:
+    active-provider: groq
+    fallback-provider: internal
+    
+    openai:
+      base-url: https://api.openai.com/v1
+      api-key: ${OPENAI_API_KEY:}
+      model: gpt-4.1-mini
+      timeout: 30s
+
+    groq:
+      base-url: https://api.groq.com/openai/v1
+      api-key: ${GROQ_API_KEY:}
+      model: openai/gpt-oss-20b
+      timeout: 30s
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+
+  endpoint:
+    health:
+      show-details: always

@@ -1,0 +1,16 @@
+/mnt/c/Work/University/Междисц/code/product-recommender/src/main/java/com/example/productrecommender/ProductRecommenderApplication.java
+/mnt/c/Work/University/Междисц/code/product-recommender/src/main/java/com/example/productrecommender/config/GroqProperties.java
+/mnt/c/Work/University/Междисц/code/product-recommender/src/main/java/com/example/productrecommender/config/LlmConfig.java
+/mnt/c/Work/University/Междисц/code/product-recommender/src/main/java/com/example/productrecommender/config/LlmProperties.java
+/mnt/c/Work/University/Междисц/code/product-recommender/src/main/java/com/example/productrecommender/config/OpenAiProperties.java
+/mnt/c/Work/University/Междисц/code/product-recommender/src/main/java/com/example/productrecommender/controller/ProductRecommendationController.java
+/mnt/c/Work/University/Междисц/code/product-recommender/src/main/java/com/example/productrecommender/dto/ProductRecommendationRequest.java
+/mnt/c/Work/University/Междисц/code/product-recommender/src/main/java/com/example/productrecommender/dto/ProductRecommendationResponse.java
+/mnt/c/Work/University/Междисц/code/product-recommender/src/main/java/com/example/productrecommender/llm/AiGateway.java
+/mnt/c/Work/University/Междисц/code/product-recommender/src/main/java/com/example/productrecommender/llm/GroqLlmClient.java
+/mnt/c/Work/University/Междисц/code/product-recommender/src/main/java/com/example/productrecommender/llm/InternalLlmClient.java
+/mnt/c/Work/University/Междисц/code/product-recommender/src/main/java/com/example/productrecommender/llm/LlmClient.java
+/mnt/c/Work/University/Междисц/code/product-recommender/src/main/java/com/example/productrecommender/llm/LlmRequest.java
+/mnt/c/Work/University/Междисц/code/product-recommender/src/main/java/com/example/productrecommender/llm/LlmResponse.java
+/mnt/c/Work/University/Междисц/code/product-recommender/src/main/java/com/example/productrecommender/llm/OpenAiLlmClient.java
+/mnt/c/Work/University/Междисц/code/product-recommender/src/main/java/com/example/productrecommender/service/ProductRecommendationService.java

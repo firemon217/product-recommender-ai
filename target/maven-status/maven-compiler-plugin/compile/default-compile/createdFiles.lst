@@ -1,0 +1,16 @@
+com/example/productrecommender/controller/ProductRecommendationController.class
+com/example/productrecommender/llm/GroqLlmClient.class
+com/example/productrecommender/llm/AiGateway.class
+com/example/productrecommender/llm/InternalLlmClient.class
+com/example/productrecommender/ProductRecommenderApplication.class
+com/example/productrecommender/config/LlmProperties.class
+com/example/productrecommender/config/OpenAiProperties.class
+com/example/productrecommender/llm/LlmRequest.class
+com/example/productrecommender/llm/LlmClient.class
+com/example/productrecommender/dto/ProductRecommendationRequest.class
+com/example/productrecommender/service/ProductRecommendationService.class
+com/example/productrecommender/config/LlmConfig.class
+com/example/productrecommender/llm/OpenAiLlmClient.class
+com/example/productrecommender/dto/ProductRecommendationResponse.class
+com/example/productrecommender/config/GroqProperties.class
+com/example/productrecommender/llm/LlmResponse.class
